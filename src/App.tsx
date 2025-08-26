@@ -4,6 +4,7 @@ import RtlLayout from "layouts/rtl";
 import AdminLayout from "layouts/admin";
 import AuthLayout from "layouts/auth";
 
+
 const App = () => {
   return (
     <Routes>
